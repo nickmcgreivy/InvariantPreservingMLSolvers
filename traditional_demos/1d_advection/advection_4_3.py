@@ -431,7 +431,7 @@ for j in range(Np):
 #    axs[j].grid(True, which="both")
 
 
-plt.style.use("seaborn")
+plt.style.use("seaborn-v0_8" if "seaborn-v0_8" in plt.style.available else "seaborn")
 
 props = dict(boxstyle="round", facecolor="wheat", alpha=0.5)
 axs[1].text(

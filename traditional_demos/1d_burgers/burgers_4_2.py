@@ -549,7 +549,7 @@ for j in range(Np):
 #    axs[j].grid(True, which="both")
 
 
-plt.style.use("seaborn")
+plt.style.use("seaborn-v0_8" if "seaborn-v0_8" in plt.style.available else "seaborn")
 
 props = dict(boxstyle="round", facecolor="wheat", alpha=0.5)
 # axs[0].text(0.4, 0.95, r'$\frac{\partial u}{\partial t} + \frac{\partial}{\partial x} \big(\frac{u^2}{2}\big) = 0$', transform=axs[0].transAxes, fontsize=10, verticalalignment='top', bbox=props)
