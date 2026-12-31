@@ -28,7 +28,7 @@ fonts = {
     "xtick.labelsize": 8,
     "ytick.labelsize": 8,
 }
-plt.style.use("seaborn")
+plt.style.use("seaborn-v0_8" if "seaborn-v0_8" in plt.style.available else "seaborn")
 plt.rcParams.update(fonts)
 
 
